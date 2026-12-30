@@ -4,6 +4,10 @@ Software-only prototype for an AI-assisted driver and vehicle safety dashboard.
 The system is explicitly labeled **PROTOTYPE / SIMULATED SENSOR DATA** and does
 not control a real vehicle.
 
+## Live demo
+
+[Open the public vehicle-safety simulator](https://ai-smart-vehicle-safety.onrender.com/). Use the built-in simulated driving scenarios to explore the software prototype; do not rely on it while driving or for a real safety decision. Camera access is optional; leave it disabled for the public demonstration. The free service may need time to wake after inactivity.
+
 ## Architecture
 
 `app.py` builds one typed `SystemState` snapshot from:
